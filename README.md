@@ -1,6 +1,6 @@
 ## EXPERIMENT NO. 1 – VERIFICATION OF KIRCHHOFF'S LAWS
 
-| **Name:Harini |  | **Reg. No.:26018082 |  |
+| **Name:**|  Harini S| **Reg. No.:**| 26018082|
 |---|---|---|---|
 | **Date:** |26/11/2026 | **Batch / Section:** |26ODJ102 |
 
@@ -53,14 +53,16 @@ b. To verify Kirchhoff's Current Law (KCL) for the given circuit.
 ## CIRCUIT DIAGRAMS
 
 ### A. KVL circuit diagram
-<img width="1423" height="737" alt="WhatsApp Image 2026-12-02 at 8 33 08 PM" src="https://github.com/user-attachments/assets/98b3f159-5b9e-4586-9c1b-20544279d456" />
+<img width="1599" height="899" alt="image" src="https://github.com/user-attachments/assets/69a8ffe6-8824-4f2f-9896-634c1371bfc4" />
 
 
 **Figure 1:** KVL verification circuit
 
 ### B. KCL circuit diagram
 
-<img width="1571" height="800" alt="WhatsApp Image 2026-12-02 at 8 37 34 PM" src="https://github.com/user-attachments/assets/4366ca98-42bc-4501-8a0a-b8fbcb61331c" />
+<img width="1599" height="899" alt="image" src="https://github.com/user-attachments/assets/112ed294-4ab9-4ba7-bfa4-a70ec9f68250" />
+
+
 
 
 **Figure 2:** KCL verification circuit
@@ -71,17 +73,15 @@ Build the KVL and KCL circuits in Proteus using the same resistor values and sup
 
 ### A. KVL simulation
 
-<img width="990" height="532" alt="image" src="https://github.com/user-attachments/assets/9f69d1fb-7d99-466a-b59a-91f3c2a8cfc8" />
-<img width="437" height="662" alt="image" src="https://github.com/user-attachments/assets/d194730f-cf9e-49c0-8a24-91d33ecd0152" />
-<img width="431" height="292" alt="image" src="https://github.com/user-attachments/assets/d75baa39-1d6e-4447-a656-2aad78e8d434" />
+<img width="1346" height="632" alt="image" src="https://github.com/user-attachments/assets/fd277e84-7b77-4378-a02a-1b691fa83cc9" />
+
+
 
 **Figure 3:** Proteus simulation of KVL circuit
 
 ### B. KCL simulation
 
-<img width="417" height="572" alt="image" src="https://github.com/user-attachments/assets/f1f4d77b-9e89-410c-ad04-2aafa33e6e3e" />
-<img width="606" height="305" alt="image" src="https://github.com/user-attachments/assets/66a959c5-a892-4190-a618-371be83ab60e" />
-<img width="400" height="535" alt="image" src="https://github.com/user-attachments/assets/03e1e1e3-c7ea-4f53-9267-f361b8dc5ef4" />
+<img width="1279" height="654" alt="image" src="https://github.com/user-attachments/assets/5184cdfd-38f7-44f7-8f0c-f90c6446d108" />
 
 
 
@@ -93,15 +93,15 @@ Build the KVL and KCL circuits in Proteus using the same resistor values and sup
 
 | S. No. | Supply voltage Vs (V) | VR1 (V) | VR2 (V) | VR3 (V) | VR1 + VR2 + VR3 (V) |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| Theoritical |  |  |  | | |
-| Practical | | | | | |
+| Theoritical | 100|  16.68| 27.8|55.6 | 100.05|
+| Practical | 100| 16.7| 27.8| 55.6| 100.1|
 
 ### B. KCL – Current measurements
 
 | S. No. | Supply voltage Vs (V) | Total current It (A) | Branch current I1 (A) | Branch current I2 (A) | Branch current I3 (A) | I1 + I2 + I3 (A) |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| Theoritical | | | | | | |
-| Practical | | | | | | |
+| Theoritical | | -1.48| 1.85| 0.56| |52.63 |
+| Practical | | 1.58| 1.05| 0.53| | 52.6|
 
 ## CALCULATIONS
 
@@ -110,8 +110,10 @@ Build the KVL and KCL circuits in Proteus using the same resistor values and sup
 According to KVL, **Vs = VR1 + VR2 + VR3**.
 
 Substitute the observed values and verify that the algebraic sum of the voltage drops is approximately equal to the supply voltage.
+<img width="1435" height="1080" alt="image" src="https://github.com/user-attachments/assets/01a69a9b-fa04-421e-a4ba-be2db529dfc3" />
 
-<img width="371" height="806" alt="image" src="https://github.com/user-attachments/assets/59ad7af2-15ae-440b-b4c2-e8a6d3dfa5a5" />
+<img width="1562" height="598" alt="image" src="https://github.com/user-attachments/assets/5da9d6ad-7a24-4487-93ed-926378e87804" />
+
 
 
 
@@ -123,9 +125,8 @@ According to KCL, **It = I1 + I2 + I3**.
 
 Substitute the observed values and verify that the total current entering the node is approximately equal to the sum of the branch currents.
 
-<img width="360" height="581" alt="image" src="https://github.com/user-attachments/assets/e80ab35d-28be-40b3-8f6b-45196e2f4e5c" />
-<img width="320" height="137" alt="image" src="https://github.com/user-attachments/assets/be77686e-5107-44c1-9764-7369b0a4b87b" />
-
+<img width="1431" height="1080" alt="image" src="https://github.com/user-attachments/assets/4085d0f0-78ca-43f2-b490-bf143b48ef49" />
+<img width="1487" height="1080" alt="image" src="https://github.com/user-attachments/assets/3994ee11-c81c-44f5-b55f-8beb75fda033" />
 
 **Figure 6:** KCL calculation
 
